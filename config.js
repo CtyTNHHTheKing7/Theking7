@@ -1,10 +1,6 @@
 // CẤU HÌNH APP THE KING 7
-// Điền 2 giá trị dưới đây theo HUONG-DAN.md (bước 4 và bước 5).
-// Để trống cả hai thì app chạy chế độ DÙNG THỬ với dữ liệu mẫu, không kết nối Google Sheet.
 window.TK7_CONFIG = {
-  // Đường dẫn Web app của Apps Script, dạng https://script.google.com/macros/s/XXXX/exec
-  API_URL: '',
-  // OAuth Client ID tạo trong Google Cloud, dạng 1234567890-abc.apps.googleusercontent.com
-  GOOGLE_CLIENT_ID: '',
+  API_URL: 'https://script.google.com/macros/s/AKfycbxfuwq4j0_RZYuYeIZjHSmy5mdHvMAZk2gEdpKqqFXKCaAwqZ_BeNKm6i8X-Gy8gROX/exec',
+  GOOGLE_CLIENT_ID: '904707263837-p96m82l7uim01ifar37f9ald77gispu5.apps.googleusercontent.com',
   APP_NAME: 'THE KING 7'
 };
